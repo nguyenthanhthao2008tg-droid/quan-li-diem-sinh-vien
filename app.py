@@ -14,8 +14,8 @@ st.set_page_config(
 # 2. Tao du lieu sinh vien
 data = {
     "Ho_ten": [
-        "An", "Binh", "Chi", "Dung", "Ha",
-        "Lan", "Minh", "Nam", "Phuc", "Trang"
+        "Hoa", "Tho", "Nghi", "Thanh", "Hieu",
+        "Huy", "Huong", "Duong", "Han", "Vinh"
     ],
 
     "Chuyen_can": [8, 9, 7, 10, 8, 6, 9, 7, 8, 9],
@@ -150,6 +150,6 @@ plt.close(fig)
 # 10. Thong tin nguoi tao
 st.markdown("---")
 
-st.caption("Người tạo ứng dụng: [Họ và tên của bạn]")
+st.caption("Người tạo ứng dụng: [Nguyễn Thanh Thảo]")
 
-st.caption("MSSV: [Mã số sinh viên của bạn]")
+st.caption("MSSV: [082308002259]")
